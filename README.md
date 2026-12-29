@@ -141,4 +141,4 @@ F1-Race-Intelligence-Dashboard/
 
 ## Author
 
-Anurag Anand Roy
+**_Anurag Anand Roy_**
