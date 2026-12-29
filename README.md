@@ -9,7 +9,7 @@ An interactive, dark-themed Formula 1 analytics dashboard and a 9-scene data sto
 | Tableau Dashboard | [F1 Race Intelligence Dashboard](https://public.tableau.com/views/F1RACINGDashboard/F1Dashboard) |
 | Tableau Story (9 scenes) | [From Global Overview to Championship Success](https://public.tableau.com/views/F1RACEStory_17982113178090/Story1) |
 | Live Website (GitHub Pages) | https://anuraganandroy.github.io/F1-Race-Intelligence-Dashboard/ |
-| Project Documentation (Google Doc) | PASTE-YOUR-GOOGLE-DOC-LINK-HERE |
+| Project Documentation (Google Doc) | https://docs.google.com/document/d/1RFalEfIjNklvy7yejY0JV91M3DJZGRasYuHpnQwBG64/edit?usp=sharing |
 
 ## Project Overview
 
