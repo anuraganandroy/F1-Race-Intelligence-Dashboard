@@ -11,12 +11,6 @@ An interactive, dark-themed Formula 1 analytics dashboard and a 9-scene data sto
 | Live Website (GitHub Pages) | https://anuraganandroy.github.io/F1-Race-Intelligence-Dashboard/ |
 | Project Documentation (Google Doc) | PASTE-YOUR-GOOGLE-DOC-LINK-HERE |
 
-## Preview
-
-![Dashboard preview](visuals/dashboard_preview.png)
-
-![Story preview](visuals/story_preview.png)
-
 ## Project Overview
 
 - **Dataset:** 13,748 rows across 5 related tables, covering the 2010-2026 Formula 1 seasons.
