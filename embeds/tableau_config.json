@@ -1,0 +1,16 @@
+{
+  "dashboard": {
+    "viz_name": "F1RACINGDashboard/F1Dashboard",
+    "host_url": "https://public.tableau.com/",
+    "static_image": "https://public.tableau.com/static/images/F1/F1RACINGDashboard/F1Dashboard/1.png",
+    "source": "link",
+    "view_url": "https://public.tableau.com/views/F1RACINGDashboard/F1Dashboard"
+  },
+  "story": {
+    "viz_name": "F1RACEStory_17982113178090/Story1",
+    "host_url": "https://public.tableau.com/",
+    "static_image": "https://public.tableau.com/static/images/F1/F1RACEStory_17982113178090/Story1/1.png",
+    "source": "link",
+    "view_url": "https://public.tableau.com/views/F1RACEStory_17982113178090/Story1"
+  }
+}
